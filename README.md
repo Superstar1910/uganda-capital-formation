@@ -29,7 +29,8 @@ Source register: `data/provenance/project-work-register.csv`. Twenty project-fol
 - case-studies/: reusable execution lessons
 - governance/: decision rights, publication, conflicts and refresh controls
 - publications/archive/: prior article, marked for revalidation
-- dist/: static website and browser inspection pages
+- dist/: static public website (deployed)
+- internal/site-archive/: former audit and inspection pages (not deployed)
 
 ## Run
 `python models/scenario.py` reproduces the strategy illustration. `python models/article_scenario.py` reproduces the September article’s piecewise investment path. `python models/facility_economics.py` demonstrates recoverable-preparation cash flows. See individual model notes. Run `python -m unittest discover -s tests` for meaningful arithmetic/reconciliation checks.
@@ -44,7 +45,7 @@ Code: MIT. New original framework documentation: CC BY 4.0. Archived work, sourc
 Live site: https://legesi.xyz/uganda-capital-formation/ . Methods and data are in this repository (`methodology/`, `models/`, `data/`). Leave comments/corrections through repository Issues. Website downloads, exports and packaged ZIP have been removed. A public GitHub repository inherently remains cloneable and its visible contents can be copied; this is not technical download prevention.
 
 
-## Expanded research and coverage audit
+## Expanded research
 
 Read the [research edition](https://legesi.xyz/uganda-capital-formation/research.html). The coverage audit and the earlier inspection page are internal working material and are no longer published on the site (`internal/site-archive/`). Source section mapping is in `data/provenance/section-coverage.csv`; primary references and verification depth are in `evidence-register.csv`. Full historical annual macro reconciliation and transaction-specific legal diligence remain open. Confidential originals and unverified credentials are excluded.
 

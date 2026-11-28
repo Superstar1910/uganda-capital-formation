@@ -1,0 +1,10 @@
+id,artifact_or_output,existing_location,status,publication_rule,acceptance_test
+R01,June strategy deck,Private source inventory,metadata_located,Synthesis only,Verify final version and content
+R01,Retirement execution paper,project-work-register P03,metadata_located,Synthesis only,Compare all sections to research edition
+R01,Hybrid infrastructure original deck,project-work-register P16,metadata_located,Synthesis only,Compare with refined version
+R01,Requirements text,project-work-register P06,metadata_located,Synthesis only,Verify coverage
+R02,Approved visuals,External visual library,unverified,Approved assets only,Match hashes and hosted paths
+R03,Five HTML pages,dist/,repository_present,Public,Verify live deployment parity
+R04,Annual GDP and GCF,data/source-register/,pending,Licensed data only,Reconcile primary observations
+R05,Conflicting assumptions,data/provenance/conflicts.csv,registered,Public with caveats,Resolve or retain explicit scenario labels
+R06,Research edition,publications/research-book.md,repository_present,Public synthesis,Review source coverage and release commit

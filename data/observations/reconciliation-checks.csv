@@ -1,0 +1,97 @@
+check,period,metric,value,unit,note
+1 baseline,2023,Strategy baseline (inherited),50.0,USD bn,Ten-fold growth strategy: approximately USD50bn in 2023
+1 baseline,2023,Strategy baseline observed,48.769,USD bn,World Bank WDI NY.GDP.MKTP.CD 2023
+1 baseline,2023,Strategy baseline difference,0.0252,ratio,inherited / observed - 1
+1 baseline,2025,Article baseline (inherited),62.0,USD bn,September 2026 article
+1 baseline,2025,Article baseline observed,61.9858,USD bn,World Bank WDI NY.GDP.MKTP.CD 2025
+1 baseline,2025,Article baseline difference,0.0002,ratio,inherited / observed - 1
+1 baseline,FY2025/26,Older deck baseline (inherited),69.0,USD bn,Older national programme deck
+1 baseline,FY2025/26,Older deck baseline observed,66.451,USD bn,IMF WEO NGDPD year label 2025
+1 baseline,FY2025/26,Older deck baseline difference,0.0384,ratio,inherited / observed - 1
+2 required CAGR,2023-2040,Nominal USD CAGR to USD500bn from WDI 2023,0.1467,ratio per year,17 elapsed years; start 48.77bn
+2 required CAGR,2025-2040,Nominal USD CAGR to USD500bn from WDI 2025,0.1493,ratio per year,15 elapsed years; start 61.99bn
+2 required CAGR,2015-2025,Historical nominal USD CAGR (WDI),0.0671,ratio per year,10 elapsed years
+2 required CAGR,2016-2025,Historical nominal USD CAGR (WDI),0.0872,ratio per year,9 elapsed years; preferred window (see 3 conversion)
+2 required CAGR,2016-2025,Historical real GDP CAGR (WDI),0.0495,ratio per year,9 elapsed years; preferred window (see 3 conversion)
+2 required CAGR,2016-2025,"Historical GDP deflator, compound",0.0435,ratio per year,9 elapsed years; preferred window (see 3 conversion)
+2 required CAGR,2016-2025,"Historical UGX depreciation, compound (implied factor)",0.0073,ratio per year,9 elapsed years; preferred window (see 3 conversion)
+2 required CAGR,2015-2025,Historical real GDP CAGR (WDI constant 2015 USD),0.0494,ratio per year,"real, not nominal"
+3 decomposition,2016,Nominal USD GDP growth (observed),-0.0983,ratio,WDI current USD
+3 decomposition,2016,Real growth,0.0478,ratio,WDI
+3 decomposition,2016,GDP deflator,0.0478,ratio,WDI
+3 decomposition,2016,UGX depreciation vs USD (+ = weaker UGX),0.2176,ratio,WDI implied conversion factor
+3 decomposition,2016,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 decomposition,2017,Nominal USD GDP growth (observed),0.0527,ratio,WDI current USD
+3 decomposition,2017,Real growth,0.0313,ratio,WDI
+3 decomposition,2017,GDP deflator,0.0465,ratio,WDI
+3 decomposition,2017,UGX depreciation vs USD (+ = weaker UGX),0.0252,ratio,WDI implied conversion factor
+3 decomposition,2017,Residual (observed - implied),-0.0,ratio,identity check; should be near zero
+3 decomposition,2018,Nominal USD GDP growth (observed),0.071,ratio,WDI current USD
+3 decomposition,2018,Real growth,0.063,ratio,WDI
+3 decomposition,2018,GDP deflator,0.0444,ratio,WDI
+3 decomposition,2018,UGX depreciation vs USD (+ = weaker UGX),0.0367,ratio,WDI implied conversion factor
+3 decomposition,2018,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 decomposition,2019,Nominal USD GDP growth (observed),0.0737,ratio,WDI current USD
+3 decomposition,2019,Real growth,0.0644,ratio,WDI
+3 decomposition,2019,GDP deflator,0.03,ratio,WDI
+3 decomposition,2019,UGX depreciation vs USD (+ = weaker UGX),0.0211,ratio,WDI implied conversion factor
+3 decomposition,2019,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 decomposition,2020,Nominal USD GDP growth (observed),0.0636,ratio,WDI current USD
+3 decomposition,2020,Real growth,0.0295,ratio,WDI
+3 decomposition,2020,GDP deflator,0.0272,ratio,WDI
+3 decomposition,2020,UGX depreciation vs USD (+ = weaker UGX),-0.0057,ratio,WDI implied conversion factor
+3 decomposition,2020,Residual (observed - implied),-0.0,ratio,identity check; should be near zero
+3 decomposition,2021,Nominal USD GDP growth (observed),0.0779,ratio,WDI current USD
+3 decomposition,2021,Real growth,0.0354,ratio,WDI
+3 decomposition,2021,GDP deflator,0.0255,ratio,WDI
+3 decomposition,2021,UGX depreciation vs USD (+ = weaker UGX),-0.015,ratio,WDI implied conversion factor
+3 decomposition,2021,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 decomposition,2022,Nominal USD GDP growth (observed),0.1242,ratio,WDI current USD
+3 decomposition,2022,Real growth,0.0459,ratio,WDI
+3 decomposition,2022,GDP deflator,0.0492,ratio,WDI
+3 decomposition,2022,UGX depreciation vs USD (+ = weaker UGX),-0.0239,ratio,WDI implied conversion factor
+3 decomposition,2022,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 decomposition,2023,Nominal USD GDP growth (observed),0.0703,ratio,WDI current USD
+3 decomposition,2023,Real growth,0.0534,ratio,WDI
+3 decomposition,2023,GDP deflator,0.0675,ratio,WDI
+3 decomposition,2023,UGX depreciation vs USD (+ = weaker UGX),0.0506,ratio,WDI implied conversion factor
+3 decomposition,2023,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 decomposition,2024,Nominal USD GDP growth (observed),0.1055,ratio,WDI current USD
+3 decomposition,2024,Real growth,0.0606,ratio,WDI
+3 decomposition,2024,GDP deflator,0.0496,ratio,WDI
+3 decomposition,2024,UGX depreciation vs USD (+ = weaker UGX),0.0069,ratio,WDI implied conversion factor
+3 decomposition,2024,Residual (observed - implied),-0.0,ratio,identity check; should be near zero
+3 decomposition,2025,Nominal USD GDP growth (observed),0.1498,ratio,WDI current USD
+3 decomposition,2025,Real growth,0.0633,ratio,WDI
+3 decomposition,2025,GDP deflator,0.052,ratio,WDI
+3 decomposition,2025,UGX depreciation vs USD (+ = weaker UGX),-0.0271,ratio,WDI implied conversion factor
+3 decomposition,2025,Residual (observed - implied),0.0,ratio,identity check; should be near zero
+3 conversion,2015,WDI implied UGX per USD,2827.7268,UGX per USD,UGX GDP / USD GDP
+3 conversion,2015,Implied vs official average rate,-0.1274,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2016,WDI implied UGX per USD,3442.9724,UGX per USD,UGX GDP / USD GDP
+3 conversion,2016,Implied vs official average rate,0.0067,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2017,WDI implied UGX per USD,3529.6763,UGX per USD,UGX GDP / USD GDP
+3 conversion,2017,Implied vs official average rate,-0.0226,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2018,WDI implied UGX per USD,3659.1455,UGX per USD,UGX GDP / USD GDP
+3 conversion,2018,Implied vs official average rate,-0.0182,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2019,WDI implied UGX per USD,3736.3038,UGX per USD,UGX GDP / USD GDP
+3 conversion,2019,Implied vs official average rate,0.0087,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2020,WDI implied UGX per USD,3715.0978,UGX per USD,UGX GDP / USD GDP
+3 conversion,2020,Implied vs official average rate,-0.0008,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2021,WDI implied UGX per USD,3659.2899,UGX per USD,UGX GDP / USD GDP
+3 conversion,2021,Implied vs official average rate,0.0201,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2022,WDI implied UGX per USD,3571.7932,UGX per USD,UGX GDP / USD GDP
+3 conversion,2022,Implied vs official average rate,-0.032,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2023,WDI implied UGX per USD,3752.477,UGX per USD,UGX GDP / USD GDP
+3 conversion,2023,Implied vs official average rate,0.0071,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2024,WDI implied UGX per USD,3778.5302,UGX per USD,UGX GDP / USD GDP
+3 conversion,2024,Implied vs official average rate,0.0057,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+3 conversion,2025,WDI implied UGX per USD,3676.237,UGX per USD,UGX GDP / USD GDP
+3 conversion,2025,Implied vs official average rate,0.0203,ratio,non-zero: WDI conversion differs from PA.NUS.FCRF; verify basis before converting other series
+4 GCF share,2015-2025,Average GCF share of GDP (WDI),0.2401,ratio,11 observations
+4 GCF share,2021-2025,Average GCF share of GDP (WDI),0.2323,ratio,5 observations
+4 GCF share,2025,GCF share of GDP (WDI),0.2265,ratio,latest observation
+4 GCF share,2025,GCF (WDI),14.0374,USD bn,"flow, current prices"
+5 IMF path,2031,IMF WEO GDP at projection horizon,115.823,USD bn,"projection, not an actual"
+5 IMF path,2031-2040,Nominal USD CAGR needed after IMF horizon,0.1765,ratio per year,9 elapsed years
+5 IMF path,2025-2031,IMF projected nominal USD CAGR,0.097,ratio per year,WEO year labels

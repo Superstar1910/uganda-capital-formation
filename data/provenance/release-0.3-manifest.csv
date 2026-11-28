@@ -4,7 +4,8 @@ R01,Retirement execution paper,project-work-register P03,metadata_located,Synthe
 R01,Hybrid infrastructure original deck,project-work-register P16,metadata_located,Synthesis only,Compare with refined version
 R01,Requirements text,project-work-register P06,metadata_located,Synthesis only,Verify coverage
 R02,Approved visuals,External visual library,unverified,Approved assets only,Match hashes and hosted paths
-R03,Five HTML pages,dist/,repository_present,Public,Verify live deployment parity
-R04,Annual GDP and GCF,data/source-register/,pending,Licensed data only,Reconcile primary observations
-R05,Conflicting assumptions,data/provenance/conflicts.csv,registered,Public with caveats,Resolve or retain explicit scenario labels
+R03,Five HTML pages,dist/,parity_passed_2026-11-28,Public,Verify live deployment parity (deployment-parity-2026-11-28.csv)
+R04,Annual GDP and GCF,data/observations/macro-observations.csv,retrieved_unreviewed,Licensed data only (WDI CC BY 4.0; IMF terms to confirm),Reconcile primary observations; add UBOS fiscal-year tables
+R05,Conflicting assumptions,data/provenance/conflicts.csv + conflicts-evidence-2026-11-28.csv,evidence_attached,Public with caveats,Resolve or retain explicit scenario labels
 R06,Research edition,publications/research-book.md,repository_present,Public synthesis,Review source coverage and release commit
+R06,Publication manifest,publications/manifest.csv,in_progress,Public,Each edition maps sources lever and review status

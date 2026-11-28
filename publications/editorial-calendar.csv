@@ -1,0 +1,16 @@
+date,series,edition,topic,primary_lever,format,status,draft_due,review_due,notes
+2026-12-01,Weekly flagship,1,What Will It Take to Build a $500 Billion Ugandan Economy?,Macro framework / investment rate,Full edition,draft_for_review,2026-11-28,2026-11-30,Draft in publications/editions/2026-12-01-what-will-it-take
+2026-12-08,Weekly flagship,2,Beyond Banks: Why Uganda Needs a Broader Capital Formation Ecosystem,Capital markets / institutional capital,Full edition,planned,2026-12-04,2026-12-07,Fortnightly explainer slot: what is a capital market?
+2026-12-15,Weekly flagship,3,Where Will the Investment Capital Come From?,Sources of capital,Full edition,planned,2026-12-11,2026-12-14,Uses data/article-2030-allocation.csv as targets-to-challenge
+2026-12-22,Weekly flagship,4,Unlocking Uganda's Retirement Savings for Productive Investment,Pension and institutional capital,Full edition,planned,2026-12-18,2026-12-21,Needs URBRA data reconciliation (conflicts.csv Pension/CIS); fortnightly explainer slot
+2026-12-29,Weekly flagship,5,Why Bankable Projects Are as Important as Available Capital,Project preparation,Full edition,planned,2026-12-24,2026-12-28,Holiday week - draft early
+2027-01-05,Weekly flagship,6,Uganda's Capital Formation Outlook for 2027,Macro framework,Full edition,planned,2026-12-31,2027-01-04,Uses IMF WEO path; first Capital Formation Monitor issued alongside; fortnightly explainer slot
+2027-01-12,Weekly flagship,7,How Guarantees Can Mobilise Capital Without Direct Government Borrowing,Guarantee architecture,Full edition,planned,2027-01-08,2027-01-11,Guarantee face value is not investment
+2027-01-19,Weekly flagship,8,From Coffee Exports to Agro-Industrial Wealth,ATMS / agro-industrialisation,Full edition,planned,2027-01-15,2027-01-18,Fortnightly explainer slot
+2027-01-26,Weekly flagship,9,Building Uganda's Infrastructure Bond Market,Capital markets / recycling,Full edition,planned,2027-01-22,2027-01-25,
+2027-02-02,Weekly flagship,10,From Mineral Resources to Industrial Capital,Mineral beneficiation,Full edition,planned,2027-01-29,2027-02-01,Fortnightly explainer slot; first monthly Monitor for January
+2027-02-09,Weekly flagship,11,Can Uganda Build a Competitive Innovation Economy?,VC and innovation,Full edition,planned,2027-02-05,2027-02-08,
+2027-02-16,Weekly flagship,12,Recycling Infrastructure Capital,Capital recycling,Full edition,planned,2027-02-12,2027-02-15,Fortnightly explainer slot
+2027-01-05,Capital Formation Monitor (monthly),1,December 2026 Monitor,Observatory indicators,Monitor,planned,2027-01-02,2027-01-04,First release of the transformation activity register summary
+2027-04-06,Economic Transformation Review (quarterly),1,Q1 2027 Review,All levers,Review,planned,2027-03-26,2027-04-02,
+2027-11-30,State of Capital Formation (annual),1,State of Capital Formation 2027,All levers,Annual report,planned,2027-10-29,2027-11-19,

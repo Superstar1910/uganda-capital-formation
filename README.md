@@ -41,12 +41,12 @@ Code: MIT. New original framework documentation: CC BY 4.0. Archived work, sourc
 
 
 ## Inspection and feedback
-Live site: https://legesi.xyz/uganda-capital-formation/ . Read methods and data in `dist/inspect.html`. Leave comments/corrections through repository Issues. Website downloads, exports and packaged ZIP have been removed. A public GitHub repository inherently remains cloneable and its visible contents can be copied; this is not technical download prevention.
+Live site: https://legesi.xyz/uganda-capital-formation/ . Methods and data are in this repository (`methodology/`, `models/`, `data/`). Leave comments/corrections through repository Issues. Website downloads, exports and packaged ZIP have been removed. A public GitHub repository inherently remains cloneable and its visible contents can be copied; this is not technical download prevention.
 
 
 ## Expanded research and coverage audit
 
-Read the [research edition](https://legesi.xyz/uganda-capital-formation/research.html) and [coverage audit](https://legesi.xyz/uganda-capital-formation/coverage.html). Source section mapping is in `data/provenance/section-coverage.csv`; primary references and verification depth are in `evidence-register.csv`. Full historical annual macro reconciliation and transaction-specific legal diligence remain open. Confidential originals and unverified credentials are excluded.
+Read the [research edition](https://legesi.xyz/uganda-capital-formation/research.html). The coverage audit and the earlier inspection page are internal working material and are no longer published on the site (`internal/site-archive/`). Source section mapping is in `data/provenance/section-coverage.csv`; primary references and verification depth are in `evidence-register.csv`. Full historical annual macro reconciliation and transaction-specific legal diligence remain open. Confidential originals and unverified credentials are excluded.
 
 
 ## Release 0.3 and the Observatory (in progress)

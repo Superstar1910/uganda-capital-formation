@@ -17,3 +17,4 @@
 3. **Editorial review** against `EDITORIAL_CHECKLIST.md`; the visual is checked (R02) and its hash recorded.
 4. **Approve**: fill in reviewers, approver and release commit in `manifest.csv`; merge the pull request.
 5. **Publish** to legesi.xyz, then Substack, LinkedIn and socials. A person with access does this; nothing posts automatically. Record the URLs in `manifest.csv`.
+6. **Update the site**: set the edition's `review_status` to `published`, fill in `published_urls`, run `python scripts/build_site.py` and merge. The Observatory page links an edition only after this step. Set `substack_url` and `linkedin_url` in `site-config.json` once the channels exist.

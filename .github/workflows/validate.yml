@@ -16,3 +16,5 @@ jobs:
       - run: python models/fetch_macro.py --offline --date 2026-11-28
       - run: python models/macro_reconciliation.py > /tmp/reconciliation.txt
       - run: git diff --exit-code -- data/observations
+      - run: python scripts/build_site.py
+      - run: git diff --exit-code -- dist

@@ -1,0 +1,16 @@
+claim,value,source,indicator,period,retrieved,status
+Bank credit to private sector Uganda,12.55% (2025); 12.82% (2015),World Bank WDI,FD.AST.PRVT.GD.ZS,2015/2025,2026-11-28,retrieved_unreviewed
+Bank credit comparators,Kenya 29.34 / Rwanda 21.98 / Tanzania 18.41 / South Africa 59.19 / Malaysia 117.92 (2025); SSA 24.72 (2023); World 91.32 (2024),World Bank WDI,FD.AST.PRVT.GD.ZS,various,2026-11-28,retrieved_unreviewed
+NPL ratio,Uganda 3.86% / Kenya 13.57% (2024),World Bank WDI,FB.AST.NPER.ZS,2024,2026-11-28,retrieved_unreviewed
+Lending rate Uganda,19.85% (latest 2018),World Bank WDI,FR.INR.LEND,2018,2026-11-28,retrieved_unreviewed - stale; refresh from BoU (backlog)
+Interest spread Uganda,10.46 pp (2018),World Bank WDI,FR.INR.LNDP,2018,2026-11-28,retrieved_unreviewed - stale
+Real interest rate Uganda,14.75% (2018),World Bank WDI,FR.INR.RINR,2018,2026-11-28,retrieved_unreviewed - stale
+Bank branches per 100k adults,Uganda 2.08 / SSA 4.01 / World 11.12 (2024),World Bank WDI,FB.CBK.BRCH.P5,2024,2026-11-28,retrieved_unreviewed
+Account ownership,Uganda 72.83% (2024),World Bank WDI (Global Findex),FX.OWN.TOTL.ZS,2024,2026-11-28,retrieved_unreviewed
+Domestic credit by financial sector Uganda,20.15% (2015) to 33.98% (2024),World Bank WDI,FS.AST.DOMS.GD.ZS,2015-2024,2026-11-28,retrieved_unreviewed
+Domestic credit to private sector Uganda,13.77% (2015) to 14.30% (2024),World Bank WDI,FS.AST.PRVT.GD.ZS,2015-2024,2026-11-28,retrieved_unreviewed
+Government gross debt,53.2% of GDP,IMF WEO Oct 2026,GGXWDG_NGDP,2025 label,2026-11-28,retrieved_unreviewed
+Retirement assets,UGX30.7tn (FY2024/25) to UGX35.6tn (March 2026),Repository conflicts register (URBRA-derived),data/provenance/conflicts.csv,FY2024/25-Mar 2026,2026-11-28,pending_reconciliation
+Retirement assets % GDP,13.5% to 15.6% of 2025 GDP,Calculated: UGX tn / WDI NY.GDP.MKTP.CN 2025 (UGX227.9tn),calculated,2025,2026-11-28,pending_reconciliation - mixes fiscal-year/date stock with calendar GDP
+Market capitalisation,Uganda not published; Kenya 16.79 / South Africa 327.24 (2025),World Bank WDI,CM.MKT.LCAP.GD.ZS,2025,2026-11-28,retrieved_unreviewed
+Annual investment ~USD14bn,22.65% of GDP (2025),World Bank WDI,NE.GDI.TOTL.CD,2025,2026-11-28,retrieved_unreviewed (Edition 1)

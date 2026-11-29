@@ -7,9 +7,11 @@ B05,Match approved visuals to hosted assets,0.3,R02,,open,2026-12-11,Hash and pa
 B06,Confirm IMF WEO fiscal-year label mapping and actual/projection boundary for Uganda,0.3,R04,,open,2026-12-04,Mapping documented in fetch_macro.py,
 B07,Confirm IMF data terms of use for redistribution,0.3,R04,,open,2026-12-04,Licence recorded in sources.csv,
 B08,Review and approve Edition 1,Weekly,R06,,in_review,2026-11-30,Checklist ticked; manifest approvals filled,
-B09,Draft Edition 2 (Beyond Banks),Weekly,,,open,2026-12-04,Edition folder with sources.csv,
+B09,Draft Edition 2 (Beyond Banks),Weekly,,,in_review,2026-12-04,Edition folder with sources.csv,
 B10,Build BAU GDP path separate from target path,0.4,,,open,2027-01-15,BAU path model with tests,IMF path is an input not the BAU
 B11,Calibrate investment needs and incremental financing sources,0.4,,,open,2027-02-15,Engine separates real growth / inflation / FX / savings / flows,
 B12,Retrieve URBRA / CMA / BoU series for observatory,Observatory,,,open,2026-12-18,indicators.csv rows marked retrieved,Hosts to be allowed in the research environment
 B13,Activity register: first 10 verified entries,Observatory,,,open,2027-01-04,Entries with evidence URL and verification date,Feeds December Monitor
 B14,Assign named owners to roles,Operations,,,open,2026-12-02,Owner column filled,
+B15,Refresh Uganda lending rates and spreads from Bank of Uganda (WDI series ends 2018),Observatory,R04,,open,2026-12-07,Current lending rate and spread in data/observations,Needed for Edition 2 final
+B16,Weekly drafting task: review each Thursday's draft branch,Weekly,,,open,ongoing,Draft reviewed or rejected by the Monday before publication,Scheduled task 'Observatory weekly edition draft'

@@ -1,5 +1,5 @@
 source_id,subject,source_url,status,review_date,notes
-STRATEGY,2040 GDP ambition,https://doingbusiness.finance.go.ug/publications/strategies/ten-fold-growth-strategy,verified_strategy_reference,2026-10-13,Approximate USD50bn 2023 to USD500bn 2040; not current baseline
+STRATEGY,2040 GDP ambition (MoFPED Tenfold Growth Strategy June 2025),https://create.finance.go.ug/sites/default/files/2025-06/TENFOLD%20GROWTH%20STRATEGY.pdf,verified_strategy_reference,2026-11-30,Old doingbusiness.finance.go.ug link returned 404; Approximate USD50bn 2023 to USD500bn 2040; not current baseline
 WDI_GDP,GDP current USD,https://api.worldbank.org/v2/country/UGA/indicator/NY.GDP.MKTP.CD?format=json,retrieved_unreviewed,2026-11-28,Validate observations before adoption
 WDI_GCF,Gross capital formation share,https://api.worldbank.org/v2/country/UGA/indicator/NE.GDI.TOTL.ZS?format=json,retrieved_unreviewed,2026-11-28,Historical averages require reproduction
 WDI_REAL,Real GDP growth,https://api.worldbank.org/v2/country/UGA/indicator/NY.GDP.MKTP.KD.ZG?format=json,retrieved_unreviewed,2026-11-28,Calendar versus fiscal reconciliation required

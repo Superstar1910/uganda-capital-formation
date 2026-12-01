@@ -1,0 +1,22 @@
+monitoring_area,indicator,source,code_or_table,frequency,basis,status
+Productive investment and GCF,Gross capital formation % GDP and USD,World Bank WDI,NE.GDI.TOTL.ZS / NE.GDI.TOTL.CD,Annual,Calendar year,retrieved
+Productive investment and GCF,Gross fixed capital formation % GDP,World Bank WDI,NE.GDI.FTOT.ZS,Annual,Calendar year,retrieved
+Productive investment and GCF,GCF by institutional sector,UBOS national accounts,Annual GDP release,Annual,Fiscal year,to_source
+Domestic savings and institutional capital,Gross domestic / national savings % GDP,World Bank WDI,NY.GDS.TOTL.ZS / NY.GNS.ICTR.ZS,Annual,Calendar year,retrieved
+Domestic savings and institutional capital,Retirement-sector assets,URBRA,Annual and quarterly reports,Quarterly,Stock,to_source
+Banking private credit and capital markets,Private-sector credit % GDP,World Bank WDI,FS.AST.PRVT.GD.ZS,Annual,Stock,retrieved
+Banking private credit and capital markets,Private-sector credit growth,Bank of Uganda,Monetary statistics,Monthly,Stock,to_source
+Banking private credit and capital markets,Bond and equity issuance; CIS assets,Capital Markets Authority,Quarterly reports,Quarterly,Flow and stock,to_source
+Infrastructure and project preparation,Projects by gate; preparation spend,Integrated Bank of Projects / PPP Unit,ibp.finance.go.ug,Quarterly,Pipeline,to_source
+Agro-industrialisation and exports,Exports % GDP,World Bank WDI,NE.EXP.GNFS.ZS,Annual,Calendar year,retrieved
+Agro-industrialisation and exports,Monthly merchandise exports by product,Bank of Uganda,Composition of exports,Monthly,Flow,to_source
+Tourism,Arrivals and receipts,Ministry of Tourism / BoU,Balance of payments,Quarterly,Flow,to_source
+Mineral beneficiation and manufacturing,Manufacturing value added,UBOS,Quarterly GDP,Quarterly,Flow,to_source
+Science technology and digital,ICT investment and connectivity,UCC / UBOS,Sector reports,Annual,Flow,to_source
+Energy affordability and productivity,Tariffs and generation capacity,ERA,Tariff schedules,Quarterly,Price,to_source
+Fiscal sustainability guarantees and de-risking,Government gross debt and balance % GDP,IMF WEO,GGXWDG_NGDP / GGXCNL_NGDP,Semi-annual,IMF fiscal-year labels,retrieved
+Fiscal sustainability guarantees and de-risking,Contingent liabilities and guarantees,MoFPED,Debt sustainability analysis / fiscal risk statement,Annual,Stock,to_source
+External capital,FDI net inflows % GDP,World Bank WDI,BX.KLT.DINV.WD.GD.ZS,Annual,Flow,retrieved
+Human capital enterprise productivity and employment,Employment and labour force,UBOS,Labour force survey,Annual,Stock,to_source
+Macro,GDP current USD and UGX; real growth; deflator; FX,World Bank WDI / IMF WEO,see data/observations,Annual,Calendar / fiscal,retrieved
+Institutional and regulatory reforms,Reform tracker,Official gazettes and regulator releases,Manual register,As warranted,Event,to_source

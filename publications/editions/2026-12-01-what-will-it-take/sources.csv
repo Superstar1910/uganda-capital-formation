@@ -1,0 +1,22 @@
+claim,value,source,indicator,period,retrieved,status
+GDP 2025,USD61.99bn,World Bank WDI,NY.GDP.MKTP.CD,2025,2026-11-28,retrieved_unreviewed
+GDP 2023,USD48.77bn,World Bank WDI,NY.GDP.MKTP.CD,2023,2026-11-28,retrieved_unreviewed
+Real growth 2025 / 2024,6.33% / 6.06%,World Bank WDI,NY.GDP.MKTP.KD.ZG,2024-2025,2026-11-28,retrieved_unreviewed
+GDP deflator 2025,5.2%,World Bank WDI,NY.GDP.DEFL.KD.ZG,2025,2026-11-28,retrieved_unreviewed
+USD GDP growth 2025,15.0%,Calculated from WDI,NY.GDP.MKTP.CD,2024-2025,2026-11-28,calculated
+UGX appreciation 2025,2.7%,Calculated from WDI implied conversion factor,NY.GDP.MKTP.CN / NY.GDP.MKTP.CD,2024-2025,2026-11-28,calculated
+Required CAGR,14.93%/yr over 15 years,Calculated,models/macro_reconciliation.py,2025-2040,2026-11-28,calculated
+Historical nominal USD CAGR,8.72%/yr (6.71% if 2015 start),Calculated from WDI,NY.GDP.MKTP.CD,2016-2025,2026-11-28,calculated
+Decomposition 2016-2025,real 4.95% / deflator 4.35% / depreciation 0.73% (compound),Calculated from WDI,see reconciliation-checks.csv,2016-2025,2026-11-28,calculated
+Real growth needed (5% deflator; stable / 2% depreciation),9.46% / 11.65%,Calculated,(1.1493 x (1+dep) / 1.05) - 1,2025-2040,2026-11-28,calculated
+IMF GDP 2031,USD115.8bn,IMF WEO Oct 2026,NGDPD,2031 (projection),2026-11-28,retrieved_unreviewed
+IMF path CAGR / CAGR needed after,9.7% / 17.65%,Calculated from IMF WEO,NGDPD,2025-2031 / 2031-2040,2026-11-28,calculated
+GCF share 2025,22.65% (USD14.04bn),World Bank WDI,NE.GDI.TOTL.ZS / NE.GDI.TOTL.CD,2025,2026-11-28,retrieved_unreviewed
+GCF average 2015-2025,24.0%,Calculated from WDI,NE.GDI.TOTL.ZS,2015-2025,2026-11-28,calculated
+GCF comparators,SSA 23.1 (2025); China 43.6 / India 38.2 / Viet Nam 34.2 (2005-14 avg); Tanzania 40.7 / Rwanda 34.1 (2025),World Bank WDI,NE.GDI.TOTL.ZS,various,2026-11-28,retrieved_unreviewed
+2040 investment at 24% / 40%,USD120bn / USD200bn,Scenario arithmetic,models/scenario.py,2040,2026-11-28,scenario_assumption
+Gross domestic savings 2025,23.1% of GDP,World Bank WDI,NY.GDS.TOTL.ZS,2025,2026-11-28,retrieved_unreviewed
+FDI inflows 2025,5.4% of GDP,World Bank WDI,BX.KLT.DINV.WD.GD.ZS,2025,2026-11-28,retrieved_unreviewed
+Private credit,Uganda 14.3 (2024); Kenya 29.4 (2025); SSA 31.7 (2023) % of GDP,World Bank WDI,FS.AST.PRVT.GD.ZS,various,2026-11-28,retrieved_unreviewed
+Government gross debt,53.2% of GDP,IMF WEO Oct 2026,GGXWDG_NGDP,2025 label,2026-11-28,retrieved_unreviewed
+Fiscal balance,-6.6% (2025 label) / -5.8% (2026 projection),IMF WEO Oct 2026,GGXCNL_NGDP,2025-2026,2026-11-28,retrieved_unreviewed

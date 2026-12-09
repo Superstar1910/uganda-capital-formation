@@ -13,3 +13,6 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
       - run: python models/article_scenario.py > /tmp/article-scenario.csv
+      - run: python models/fetch_macro.py --offline --date 2026-11-28
+      - run: python models/macro_reconciliation.py > /tmp/reconciliation.txt
+      - run: git diff --exit-code -- data/observations

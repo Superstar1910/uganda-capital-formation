@@ -47,3 +47,10 @@ Live site: https://legesi.xyz/uganda-capital-formation/ . Read methods and data 
 ## Expanded research and coverage audit
 
 Read the [research edition](https://legesi.xyz/uganda-capital-formation/research.html) and [coverage audit](https://legesi.xyz/uganda-capital-formation/coverage.html). Source section mapping is in `data/provenance/section-coverage.csv`; primary references and verification depth are in `evidence-register.csv`. Full historical annual macro reconciliation and transaction-specific legal diligence remain open. Confidential originals and unverified credentials are excluded.
+
+
+## Release 0.3 and the Observatory (in progress)
+- Macro evidence: `data/observations/` (rebuild with `python models/fetch_macro.py --offline` and `python models/macro_reconciliation.py`).
+- Release gates and findings: `data/provenance/reconciliation-2026-11-28.md`.
+- Publication programme (*Uganda 2040 | The Capital Formation Observatory*): `publications/README.md`. The Edition 1 draft is in `publications/editions/2026-12-01-what-will-it-take/` and awaits review.
+- Observatory and team: `data/observatory/`, `implementation/team/`.
